@@ -4,4 +4,6 @@ This package implements analysis and design of reinforced concrete sections usin
 
 This Wiki will document the underlying theory and code implementation.
 
+1. [Stress Block for Concrete in Flexure](stress-block-for-concrete-in-flexure)
+
 
